@@ -1,8 +1,8 @@
-# Sur Studio – Free Online Harmonium
+# WebHarmonium – Online Harmonium
 
 **Live Website:** [https://ekvansh9-pixel.github.io/sur-studio-pro/](https://ekvansh9-pixel.github.io/sur-studio-pro/)
 
-**Sur Studio** is a professional, high-fidelity browser-based digital harmonium designed for classical Indian music practice, vocal accompaniment, and keyboard exploration. Powered by the Web Audio API, it delivers authentic free-reed acoustic resonance, responsive polyphony, tone equalization, precision rhythm generation, and hardware MIDI support with zero latency or timer drift.
+**WebHarmonium** is a professional, high-fidelity browser-based online harmonium designed for playing Indian music in your browser with keyboard controls and a precision metronome. Powered by the Web Audio API, it delivers authentic free-reed acoustic resonance, responsive polyphony, tone equalization, precision rhythm generation, and hardware MIDI support with no installation required.
 
 ---
 

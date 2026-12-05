@@ -1,4 +1,4 @@
-# robots.txt for Sur Studio
+# robots.txt for WebHarmonium
 # Allow all search engines and crawlers full access
 
 User-agent: *

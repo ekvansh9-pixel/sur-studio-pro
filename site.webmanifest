@@ -1,7 +1,7 @@
 {
-  "name": "Sur Studio – Free Virtual Harmonium",
-  "short_name": "Sur Studio",
-  "description": "Play free virtual harmonium online with authentic acoustic reed sound, 23 responsive keys, and precision metronome. Practice Indian classical music with Sur Studio.",
+  "name": "WebHarmonium – Online Harmonium",
+  "short_name": "WebHarmonium",
+  "description": "Play a free online harmonium with keyboard controls and a precision metronome. Practice Indian music instantly in your browser. No installation required.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f8fafc",
