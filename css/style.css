@@ -1090,7 +1090,7 @@ body {
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 420px) {
     .brand,
     .brand-link {
         gap: 8px;
@@ -1100,10 +1100,15 @@ body {
         height: 38px;
     }
     .brand-title {
-        font-size: 14px;
+        font-size: 13.5px;
+        letter-spacing: 0.25px;
     }
     .brand-sub {
         font-size: 8.5px;
+    }
+    .app-header .back-btn {
+        padding: 5px 8px;
+        font-size: 11px;
     }
 }
 
