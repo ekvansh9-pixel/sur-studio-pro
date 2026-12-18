@@ -13,14 +13,126 @@
 
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
-    <!-- Schema.org WebSite Structured Data (Google Search Site Name) -->
+    <meta name="application-name" content="WebHarmonium">
+    <meta name="apple-mobile-web-app-title" content="WebHarmonium">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <!-- Schema.org Structured Data Graph (Organization + Logo, WebSite, WebApplication, FAQPage) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "WebHarmonium",
-      "alternateName": "Online Harmonium",
-      "url": "https://ekvansh9-pixel.github.io/sur-studio-pro/"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#organization",
+          "name": "WebHarmonium",
+          "alternateName": "Online Harmonium",
+          "url": "https://ekvansh9-pixel.github.io/sur-studio-pro/",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#logo",
+            "url": "https://ekvansh9-pixel.github.io/sur-studio-pro/assets/logo.png",
+            "contentUrl": "https://ekvansh9-pixel.github.io/sur-studio-pro/assets/logo.png",
+            "width": 512,
+            "height": 512,
+            "caption": "WebHarmonium Official Logo"
+          },
+          "image": {
+            "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#logo"
+          },
+          "sameAs": [
+            "https://github.com/ekvansh9-pixel/sur-studio-pro"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#website",
+          "name": "WebHarmonium",
+          "alternateName": "Online Harmonium",
+          "url": "https://ekvansh9-pixel.github.io/sur-studio-pro/",
+          "publisher": {
+            "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#webapp",
+          "name": "WebHarmonium",
+          "alternateName": [
+            "Online Harmonium",
+            "Web Harmonium",
+            "Free Online Harmonium"
+          ],
+          "url": "https://ekvansh9-pixel.github.io/sur-studio-pro/",
+          "description": "Play a free online harmonium with keyboard controls and a precision metronome. Practice Indian music instantly in your browser. No installation required.",
+          "applicationCategory": "MusicApplication",
+          "operatingSystem": "All modern browsers (Chrome, Edge, Firefox, Safari)",
+          "browserRequirements": "Requires JavaScript and Web Audio API support",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "image": "https://ekvansh9-pixel.github.io/sur-studio-pro/assets/og-image.png",
+          "screenshot": "https://ekvansh9-pixel.github.io/sur-studio-pro/assets/og-image.png",
+          "publisher": {
+            "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#organization"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": [
+            "23-Key Virtual Harmonium Keyboard (Mandra, Madhya, Taar Saptak)",
+            "Authentic acoustic harmonium multi-reed audio engine",
+            "Procedural additive synthesis offline fallback",
+            "Sample-accurate precision Web Audio metronome (30-240 BPM)",
+            "Bhatkhande Indian Sargam and Western note notation modes",
+            "Semitone pitch transposition and octave register shift",
+            "Dynamic reed layering and 3-band tone equalization",
+            "Acoustic convolution reverb and dynamics limiter",
+            "Hardware Web MIDI controller support",
+            "Custom audio sampler with sample file import"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://ekvansh9-pixel.github.io/sur-studio-pro/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I play WebHarmonium using a computer keyboard?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Click Start Harmonium, then use keys E, R, T, Y, U, I, and O to play Madhya Saptak Sa, Re, Ga, Ma, Pa, Dha, and Ni. Keys backtick, Q, W play lower Mandra Saptak notes, P, [, ], and backslash play Taar Saptak notes, and number keys 1, 2, 4, 5, 7, 8, 9, -, = play Komal and Teevra reeds."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to install any software or plugin to play?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No installation or account is required. WebHarmonium runs directly inside Chrome, Firefox, Edge, and Safari using standard Web Audio API synthesis and multi-reed audio samples."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I switch between Sargam and Western note names and change pitch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Use the Key Labels toggle above the keyboard to switch between Bhatkhande Indian Sargam notation, Western note names, or unlabeled keys, and use the Transpose and Octave controls to shift your root pitch (Sa) from C through B."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does WebHarmonium include a metronome and external MIDI support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It includes a precision Web Audio metronome from 30 to 240 BPM with Tap Tempo and 4/4, 3/4, and 6/8 meters, plus plug-and-play hardware Web MIDI keyboard support."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 
@@ -37,10 +149,11 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="WebHarmonium">
     <meta property="og:url" content="https://ekvansh9-pixel.github.io/sur-studio-pro/">
-    <meta property="og:title" content="Online Harmonium – Play Indian Music in Your Browser | WebHarmonium">
+    <meta property="og:title" content="Online Harmonium | WebHarmonium">
     <meta property="og:description" content="Play a free online harmonium with keyboard controls and a precision metronome. Practice Indian music instantly in your browser. No installation required.">
     <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://ekvansh9-pixel.github.io/sur-studio-pro/assets/og-image.png">
+    <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="WebHarmonium – Online Harmonium for Playing Indian Music in Your Browser">
@@ -48,47 +161,9 @@
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://ekvansh9-pixel.github.io/sur-studio-pro/">
-    <meta name="twitter:title" content="Online Harmonium – Play Indian Music in Your Browser | WebHarmonium">
+    <meta name="twitter:title" content="Online Harmonium | WebHarmonium">
     <meta name="twitter:description" content="Play a free online harmonium with keyboard controls and a precision metronome. Practice Indian music instantly in your browser. No installation required.">
     <meta name="twitter:image" content="https://ekvansh9-pixel.github.io/sur-studio-pro/assets/og-image.png">
-
-    <!-- Schema.org WebApplication Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "WebHarmonium",
-      "alternateName": [
-        "Online Harmonium",
-        "Web Harmonium",
-        "Free Online Harmonium"
-      ],
-      "url": "https://ekvansh9-pixel.github.io/sur-studio-pro/",
-      "description": "Play a free online harmonium with keyboard controls and a precision metronome. Practice Indian music instantly in your browser. No installation required.",
-      "applicationCategory": "MusicApplication",
-      "operatingSystem": "All modern browsers (Chrome, Edge, Firefox, Safari)",
-      "browserRequirements": "Requires JavaScript and Web Audio API support",
-      "inLanguage": "en",
-      "isAccessibleForFree": true,
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "featureList": [
-        "23-Key Virtual Harmonium Keyboard (Mandra, Madhya, Taar Saptak)",
-        "Authentic acoustic harmonium multi-reed audio engine",
-        "Procedural additive synthesis offline fallback",
-        "Sample-accurate precision Web Audio metronome (30-240 BPM)",
-        "Bhatkhande Indian Sargam and Western note notation modes",
-        "Semitone pitch transposition and octave register shift",
-        "Dynamic reed layering and 3-band tone equalization",
-        "Acoustic convolution reverb and dynamics limiter",
-        "Hardware Web MIDI controller support",
-        "Custom audio sampler with sample file import"
-      ]
-    }
-    </script>
 
     <!-- Security Meta Protections for Static Deployment -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' https://cdnjs.cloudflare.com; img-src 'self' data:; media-src 'self' https:; connect-src 'self' https:; object-src 'none'; base-uri 'self';">
@@ -97,7 +172,7 @@
     <!-- Fonts & Icons with Subresource Integrity (SRI) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 
 <body>
@@ -108,7 +183,7 @@
         <header class="app-header">
             <div class="brand">
                 <div class="brand-icon" title="WebHarmonium">
-                    <img src="assets/sur-studio-logo.webp" class="brand-logo-img" alt="WebHarmonium Online Harmonium Logo" width="780" height="528">
+                    <img src="assets/webharmonium-logo.webp" class="brand-logo-img" alt="WebHarmonium Online Harmonium Logo" width="780" height="528" fetchpriority="high">
                 </div>
                 <div class="brand-text">
                     <h1 class="brand-title">WebHarmonium</h1>
@@ -447,6 +522,57 @@
             </details>
 
         </main>
+
+        <!-- ── Crawlable Instrument Guide & FAQs ───────────────────────── -->
+        <section class="seo-guide-card" aria-label="Online Harmonium Guide">
+            <div class="guide-header">
+                <h2>About WebHarmonium – Free Online Harmonium</h2>
+                <p>Practice Indian classical music, vocal <em>Riyaz</em>, bhajans, and ragas directly in your browser. <strong>WebHarmonium</strong> combines 23 responsive reed keys across Mandra, Madhya, and Taar Saptak with authentic multi-reed audio, a 30–240 BPM precision metronome, and plug-and-play MIDI hardware support.</p>
+            </div>
+
+            <div class="guide-grid">
+                <div class="guide-box">
+                    <h3>Keyboard Controls &amp; Sargam Layout</h3>
+                    <ul>
+                        <li><strong>Mandra Saptak:</strong> <code>`</code> (P&#803;), <code>Q</code> (D&#803;), <code>W</code> (N&#803;)</li>
+                        <li><strong>Madhya Saptak:</strong> <code>E</code> (Sa), <code>R</code> (Re), <code>T</code> (Ga), <code>Y</code> (Ma), <code>U</code> (Pa), <code>I</code> (Dha), <code>O</code> (Ni)</li>
+                        <li><strong>Taar Saptak:</strong> <code>P</code> (S&#775;), <code>[</code> (R&#775;), <code>]</code> (G&#775;), <code>\</code> (M&#775;)</li>
+                        <li><strong>Komal &amp; Teevra Reeds:</strong> <code>1</code>, <code>2</code>, <code>4</code>, <code>5</code>, <code>7</code>, <code>8</code>, <code>9</code>, <code>-</code>, <code>=</code></li>
+                    </ul>
+                </div>
+
+                <div class="guide-box">
+                    <h3>Music Practice Tools</h3>
+                    <ul>
+                        <li><strong>Sargam &amp; Western Labels:</strong> Toggle between Bhatkhande swara notation and Western pitch names.</li>
+                        <li><strong>Pitch &amp; Layered Reeds:</strong> Transpose <code>-11</code> to <code>+11</code> semitones (A4 = 440 Hz) and stack up to <code>4</code> chorus reeds.</li>
+                        <li><strong>Tone Shaping &amp; Metronome:</strong> Shape Attack/Release envelopes, 3-band EQ, reverb, and sync with <code>4/4</code>, <code>3/4</code>, or <code>6/8</code> click meters.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <h3>Frequently Asked Questions</h3>
+                <dl class="faq-list">
+                    <div class="faq-item">
+                        <dt>How do I play WebHarmonium using a computer keyboard?</dt>
+                        <dd>Click Start Harmonium, then use keys E, R, T, Y, U, I, and O to play Madhya Saptak Sa, Re, Ga, Ma, Pa, Dha, and Ni. Keys backtick, Q, W play lower Mandra Saptak notes, P, [, ], and backslash play Taar Saptak notes, and number keys 1, 2, 4, 5, 7, 8, 9, -, = play Komal and Teevra reeds.</dd>
+                    </div>
+                    <div class="faq-item">
+                        <dt>Do I need to install any software or plugin to play?</dt>
+                        <dd>No installation or account is required. WebHarmonium runs directly inside Chrome, Firefox, Edge, and Safari using standard Web Audio API synthesis and multi-reed audio samples.</dd>
+                    </div>
+                    <div class="faq-item">
+                        <dt>Can I switch between Sargam and Western note names and change pitch?</dt>
+                        <dd>Yes. Use the Key Labels toggle above the keyboard to switch between Bhatkhande Indian Sargam notation, Western note names, or unlabeled keys, and use the Transpose and Octave controls to shift your root pitch (Sa) from C through B.</dd>
+                    </div>
+                    <div class="faq-item">
+                        <dt>Does WebHarmonium include a metronome and external MIDI support?</dt>
+                        <dd>Yes. It includes a precision Web Audio metronome from 30 to 240 BPM with Tap Tempo and 4/4, 3/4, and 6/8 meters, plus plug-and-play hardware Web MIDI keyboard support.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
 
         <!-- ── Site Footer ─────────────────────────────────────────── -->
         <footer class="site-footer">

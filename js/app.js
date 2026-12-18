@@ -1,5 +1,5 @@
 /**
- * SUR STUDIO - Clean & Simple Digital Harmonium + Metronome
+ * WebHarmonium - Clean & Simple Digital Harmonium + Metronome
  * Preserves all core harmonium audio features, MIDI, QWERTY input, and custom sampler.
  * Features a streamlined single-page layout with a built-in precision metronome.
  */

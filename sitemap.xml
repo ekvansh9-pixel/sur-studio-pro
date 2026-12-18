@@ -1,20 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://ekvansh9-pixel.github.io/sur-studio-pro/</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://ekvansh9-pixel.github.io/sur-studio-pro/assets/logo.png</image:loc>
+            <image:title>WebHarmonium Official Logo</image:title>
+            <image:caption>WebHarmonium circular harmonium and musical note emblem</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://ekvansh9-pixel.github.io/sur-studio-pro/assets/webharmonium-logo.webp</image:loc>
+            <image:title>WebHarmonium Harmonium Illustration</image:title>
+            <image:caption>WebHarmonium illustrated acoustic harmonium with musical notation</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://ekvansh9-pixel.github.io/sur-studio-pro/assets/og-image.png</image:loc>
+            <image:title>WebHarmonium – Online Harmonium Preview</image:title>
+            <image:caption>WebHarmonium free online harmonium and precision metronome</image:caption>
+        </image:image>
     </url>
     <url>
         <loc>https://ekvansh9-pixel.github.io/sur-studio-pro/about.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://ekvansh9-pixel.github.io/sur-studio-pro/privacy.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SUR STUDIO — Modern Digital Harmonium & Metronome
+   WebHarmonium — Online Harmonium & Precision Metronome
    Clean, Professional, Light Studio Design
    Palette: Light Studio Canvas, Crisp White Cards, Warm Ivory & Ebony Keys,
             Teak Wood Framing, Muted Warm Amber Accents, Deep Slate Typography
@@ -103,15 +103,6 @@ body {
     flex-shrink: 0;
 }
 
-.brand-logo-svg {
-    display: block;
-    width: 40px;
-    height: 40px;
-    border-radius: 9px;
-    box-shadow: 0 3px 10px rgba(180, 83, 9, 0.28);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
 .brand-logo-img {
     display: block;
     width: auto;
@@ -119,11 +110,6 @@ body {
     max-width: 100%;
     object-fit: contain;
     transition: transform 0.2s ease;
-}
-
-.brand:hover .brand-logo-svg {
-    transform: translateY(-1px);
-    box-shadow: 0 4px 14px rgba(180, 83, 9, 0.35);
 }
 
 .brand:hover .brand-logo-img {
@@ -1052,10 +1038,6 @@ body {
     .brand-icon {
         height: 44px;
     }
-    .brand-logo-svg {
-        width: 36px;
-        height: 36px;
-    }
     .brand-logo-img {
         height: 44px;
         width: auto;
@@ -1234,5 +1216,112 @@ body {
 .back-btn:hover {
     background: var(--accent-amber-subtle);
     border-color: var(--accent-amber);
+}
+
+/* ── SEO Instrument Guide & FAQ Section ─────────────────────── */
+.seo-guide-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: 22px 24px;
+    margin-top: 20px;
+    box-shadow: var(--shadow-card);
+}
+
+.guide-header h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.guide-header p {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.guide-box {
+    background: var(--bg-card-subtle);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+}
+
+.guide-box h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-amber);
+    margin-bottom: 8px;
+}
+
+.guide-box ul {
+    list-style: disc;
+    margin-left: 18px;
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+.guide-box li {
+    margin-bottom: 4px;
+}
+
+.guide-box code {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 3px;
+    padding: 0 4px;
+    font-size: 11.5px;
+    color: var(--text-primary);
+}
+
+.faq-section {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-light);
+}
+
+.faq-section h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+.faq-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 18px;
+}
+
+.faq-item dt {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 3px;
+}
+
+.faq-item dd {
+    font-size: 12px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+@media (max-width: 720px) {
+    .seo-guide-card {
+        padding: 16px;
+    }
+    .guide-grid,
+    .faq-list {
+        grid-template-columns: 1fr;
+    }
 }
 

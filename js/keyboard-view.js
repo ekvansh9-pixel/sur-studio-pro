@@ -1,5 +1,5 @@
 /**
- * SUR STUDIO - Clean & Professional Harmonium Keyboard View (SVG)
+ * WebHarmonium - Clean & Professional Harmonium Keyboard View (SVG)
  * High-definition 23-key ivory & ebony keyboard with realistic tactile depth,
  * octave boundary separators, toggleable label modes (Sargam / Western / Off),
  * and smooth touch/mouse glissando.

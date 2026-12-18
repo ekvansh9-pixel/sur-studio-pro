@@ -1,8 +1,12 @@
 # robots.txt for WebHarmonium
-# Allow all search engines and crawlers full access
+# Allow all search engines, crawlers, and image indexers full access
 
 User-agent: *
 Allow: /
+
+User-agent: Googlebot-Image
+Allow: /favicon.ico
+Allow: /assets/
 
 # Sitemap Location
 Sitemap: https://ekvansh9-pixel.github.io/sur-studio-pro/sitemap.xml
